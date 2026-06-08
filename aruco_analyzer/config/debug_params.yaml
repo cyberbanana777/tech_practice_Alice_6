@@ -1,0 +1,13 @@
+/aruco_analyzer:  
+  ros__parameters:
+    enable_logging: true
+    enable_debug_flow: true
+    enable_rviz_markers: true
+    aruco_dictionary: "DICT_5X5_250"
+    marker_size: 0.05
+    camera_topic: "/camera/camera/color/image_raw/compressed"
+    camera_info_topic: "/camera/camera/color/camera_info"
+    output_image_topic: "/aruco/image/compressed"
+    output_camera_info_topic: '/aruco/camera_info'
+    output_poses_topic: "/aruco/markers"
+    rviz_markers_topic: "/aruco/markers_rviz"
